@@ -8,7 +8,7 @@ The product requirements live in [docs/prd.md](docs/prd.md). The site renders di
 
 ## Design Direction
 
-Steam-soft dark pine and warm paper with arched imagery, copper accents, Fraunces serif display, and Manrope body text. A quiet, spacious bathhouse edit: dark pine hero with arched renders, copper rule lines, pill buttons, serif headlines with italic accents, and alternating warm paper and deep green sections. All visual styling lives in a single bespoke `src/styles/site.css`.
+Quiet-luxury bathhouse with deep pine, limestone paper, muted copper, Fraunces serif, and Manrope body text. A calm, photography-first bathhouse system with rectangular image frames, hairline cards, soft ambient shadows, understated 6px controls, and refined serif typography. Clean editorial spacing replaces the arched gradients, pill clutter, and offset blocks.
 
 ## Features
 

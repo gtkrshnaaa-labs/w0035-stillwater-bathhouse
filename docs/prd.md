@@ -5,7 +5,7 @@
 - Concept: Neighbourhood bathhouse with guided heat rituals, a session planner, visit guide, and journal
 - Owner: gtkrshnaaa
 - Status: Implemented (v1)
-- Design direction: Steam-soft dark pine and warm paper with arched imagery, copper accents, Fraunces serif display, and Manrope body text
+- Design direction: Quiet-luxury bathhouse with deep pine, limestone paper, muted copper, Fraunces serif, and Manrope body text
 
 ## 1. Product Summary
 Stillwater Bathhouse is a design stock bathhouse site. It presents three guided heat rituals, a four-part session planner with live totals and saved confirmation, a first-visit guide with an FAQ accordion, and an editorial journal.
@@ -24,7 +24,7 @@ Stillwater Bathhouse is a design stock bathhouse site. It presents three guided 
 Local professionals, couples, and visitors looking for a restorative, screen-free evening or weekend ritual in the city.
 
 ## 5. Brand and Visual Direction
-A quiet, spacious bathhouse edit: dark pine hero with arched renders, copper rule lines, pill buttons, serif headlines with italic accents, and alternating warm paper and deep green sections. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
+A calm, photography-first bathhouse system with rectangular image frames, hairline cards, soft ambient shadows, understated 6px controls, and refined serif typography. Clean editorial spacing replaces the arched gradients, pill clutter, and offset blocks. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
 
 ## 6. Routes and Information Architecture
 | Route | Purpose |
