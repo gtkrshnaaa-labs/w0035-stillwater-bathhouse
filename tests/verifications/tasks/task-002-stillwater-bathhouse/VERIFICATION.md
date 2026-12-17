@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 1
-- Generated: 2026-12-17T07:41:13.386269Z
+- Revision: 2
+- Generated: 2026-12-17T11:41:59.308695Z
 - Project: Stillwater Bathhouse
 - Target: http://127.0.0.1:4344/
-- Git commit: `98e4bf69a2ae7cfe7308c1782444c42a8f1a8ca5`
+- Git commit: `8eb0f2f67b779192fb26a45197960359c07a0b47`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -60,23 +60,23 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-001/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-001/02-home-mobile.jpg) |
-| rituals-desktop | `/pages/rituals.html` | rituals | yes | passed | 100/100 | PASS | PASS | [rituals-desktop](screenshots/run-001/03-rituals-desktop.jpg) |
-| book-desktop | `/pages/book.html` | session planner | yes | passed | 100/100 | PASS | PASS | [book-desktop](screenshots/run-001/04-book-desktop.jpg) |
-| book-configured | `/pages/book.html` | planner totals | yes | passed | 100/100 | PASS | PASS | [book-configured](screenshots/run-001/05-book-configured.jpg) |
-| book-confirmed | `/pages/book.html` | booking confirmation | yes | passed | 100/100 | PASS | PASS | [book-confirmed](screenshots/run-001/06-book-confirmed.jpg) |
-| visit-desktop | `/pages/visit.html` | visit guide | yes | passed | 100/100 | PASS | PASS | [visit-desktop](screenshots/run-001/07-visit-desktop.jpg) |
-| visit-faq-open | `/pages/visit.html` | faq accordion | yes | passed | 100/100 | PASS | PASS | [visit-faq-open](screenshots/run-001/08-visit-faq-open.jpg) |
-| journal-desktop | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-desktop](screenshots/run-001/09-journal-desktop.jpg) |
-| article-desktop | `/pages/journal/why-we-plunge-between-rounds.html` | journal article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-001/10-article-desktop.jpg) |
-| book-mobile | `/pages/book.html` | planner mobile | yes | passed | 100/100 | PASS | PASS | [book-mobile](screenshots/run-001/11-book-mobile.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
+| rituals-desktop | `/pages/rituals.html` | rituals | yes | passed | 100/100 | PASS | PASS | [rituals-desktop](screenshots/run-002/03-rituals-desktop.jpg) |
+| book-desktop | `/pages/book.html` | session planner | yes | passed | 100/100 | PASS | PASS | [book-desktop](screenshots/run-002/04-book-desktop.jpg) |
+| book-configured | `/pages/book.html` | planner totals | yes | passed | 100/100 | PASS | PASS | [book-configured](screenshots/run-002/05-book-configured.jpg) |
+| book-confirmed | `/pages/book.html` | booking confirmation | yes | passed | 100/100 | PASS | PASS | [book-confirmed](screenshots/run-002/06-book-confirmed.jpg) |
+| visit-desktop | `/pages/visit.html` | visit guide | yes | passed | 100/100 | PASS | PASS | [visit-desktop](screenshots/run-002/07-visit-desktop.jpg) |
+| visit-faq-open | `/pages/visit.html` | faq accordion | yes | passed | 100/100 | PASS | PASS | [visit-faq-open](screenshots/run-002/08-visit-faq-open.jpg) |
+| journal-desktop | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-desktop](screenshots/run-002/09-journal-desktop.jpg) |
+| article-desktop | `/pages/journal/why-we-plunge-between-rounds.html` | journal article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-002/10-article-desktop.jpg) |
+| book-mobile | `/pages/book.html` | planner mobile | yes | passed | 100/100 | PASS | PASS | [book-mobile](screenshots/run-002/11-book-mobile.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-001/01-home-desktop.jpg)
+![home-desktop](screenshots/run-002/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -88,13 +88,13 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/01-home-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-001/02-home-mobile.jpg)
+![home-mobile](screenshots/run-002/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -106,13 +106,13 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/02-home-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### rituals-desktop
 
-![rituals-desktop](screenshots/run-001/03-rituals-desktop.jpg)
+![rituals-desktop](screenshots/run-002/03-rituals-desktop.jpg)
 
 - Page: `/pages/rituals.html`
 - Feature: rituals
@@ -124,13 +124,13 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/03-rituals-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/03-rituals-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### book-desktop
 
-![book-desktop](screenshots/run-001/04-book-desktop.jpg)
+![book-desktop](screenshots/run-002/04-book-desktop.jpg)
 
 - Page: `/pages/book.html`
 - Feature: session planner
@@ -142,13 +142,13 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/04-book-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/04-book-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### book-configured
 
-![book-configured](screenshots/run-001/05-book-configured.jpg)
+![book-configured](screenshots/run-002/05-book-configured.jpg)
 
 - Page: `/pages/book.html`
 - Feature: planner totals
@@ -160,13 +160,13 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/05-book-configured.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/05-book-configured.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### book-confirmed
 
-![book-confirmed](screenshots/run-001/06-book-confirmed.jpg)
+![book-confirmed](screenshots/run-002/06-book-confirmed.jpg)
 
 - Page: `/pages/book.html`
 - Feature: booking confirmation
@@ -178,13 +178,13 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/06-book-confirmed.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/06-book-confirmed.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### visit-desktop
 
-![visit-desktop](screenshots/run-001/07-visit-desktop.jpg)
+![visit-desktop](screenshots/run-002/07-visit-desktop.jpg)
 
 - Page: `/pages/visit.html`
 - Feature: visit guide
@@ -196,13 +196,13 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/07-visit-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/07-visit-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### visit-faq-open
 
-![visit-faq-open](screenshots/run-001/08-visit-faq-open.jpg)
+![visit-faq-open](screenshots/run-002/08-visit-faq-open.jpg)
 
 - Page: `/pages/visit.html`
 - Feature: faq accordion
@@ -214,13 +214,13 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/08-visit-faq-open.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/08-visit-faq-open.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### journal-desktop
 
-![journal-desktop](screenshots/run-001/09-journal-desktop.jpg)
+![journal-desktop](screenshots/run-002/09-journal-desktop.jpg)
 
 - Page: `/pages/journal.html`
 - Feature: journal index
@@ -232,13 +232,13 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/09-journal-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/09-journal-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### article-desktop
 
-![article-desktop](screenshots/run-001/10-article-desktop.jpg)
+![article-desktop](screenshots/run-002/10-article-desktop.jpg)
 
 - Page: `/pages/journal/why-we-plunge-between-rounds.html`
 - Feature: journal article
@@ -250,13 +250,13 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/10-article-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/10-article-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### book-mobile
 
-![book-mobile](screenshots/run-001/11-book-mobile.jpg)
+![book-mobile](screenshots/run-002/11-book-mobile.jpg)
 
 - Page: `/pages/book.html`
 - Feature: planner mobile
@@ -268,15 +268,17 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/11-book-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/11-book-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 
 ## Findings and Fixes
 
 - Revision 1 passed the initial implementation audit at 100/100.
-- Automated Playwright and axe checks pass with zero violations; all required screenshots were reviewed at 100/100.
+- Revision 2 audited the shipped visual system against real-world sector expectations, removed cartoon-like motifs, and rebuilt typography, palette, component geometry, and photo-ready framing for credible production use.
+- The audit findings and revised art direction are documented in `docs/design-audit.md`.
+- Automated Playwright and axe checks pass with zero violations; all revision 2 screenshots were reviewed at 100/100.
 
 ## Blocked and Untested Items
 
@@ -291,13 +293,15 @@ Complete Neighbourhood bathhouse with guided heat rituals, a session planner, vi
 
 ## Existing Evidence Audit
 
-- Revision 1 seals fresh evidence under `screenshots/run-001` at 100/100.
+- Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
+- Revision 2 seals fresh evidence under `screenshots/run-002` at 100/100.
 
 ## Revision History
 
 | Revision | Status | Score | Run | Screenshots | Generated |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | verified | 100/100 | run-001 | 11 | 2026-12-17T07:41:13.386269Z |
+| 2 | verified | 100/100 | run-002 | 11 | 2026-12-17T11:41:59.308695Z |
 
 ## Verification Seal
 
