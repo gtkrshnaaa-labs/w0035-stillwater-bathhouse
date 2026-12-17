@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book | Stillwater</title>
+    <meta name="description" content="Plan a Stillwater Bathhouse session with ritual, date, time, guests, extras, live total, and saved confirmation." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#161d1c" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-book" data-page="book">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">SW</span>
+    <span class="brand-text"><span class="brand-name">Stillwater</span><span class="brand-sub">Sauna, steam, and cold plunge rituals</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link" href="pages/rituals.html">Rituals</a><a class="nav-link is-active" href="pages/book.html" aria-current="page">Book</a><a class="nav-link" href="pages/visit.html">Visit</a><a class="nav-link" href="pages/journal.html">Journal</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/book.html">Plan a session</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="page-head page-head--center">
+    <p class="eyebrow eyebrow--copper">Session planner</p>
+    <h1>Plan your <em>ritual.</em></h1>
+    <p class="lede">Pick a ritual, a date, and a time. We hold the places and email your arrival notes. Nothing is charged online.</p>
+  </header>
+  <section class="planner" aria-label="Session planner">
+    <form class="planner-form" id="planner-form" novalidate>
+      <fieldset class="planner-block">
+        <legend><span>01</span> Choose a ritual</legend>
+        <div class="ritual-options"><label class="ritual-option"><input type="radio" name="ritual" value="stillwater-circuit" data-name="Stillwater Circuit" data-price="48" checked /><span><strong>Stillwater Circuit</strong><em>2.5 hours / $48</em></span></label><label class="ritual-option"><input type="radio" name="ritual" value="deep-heat" data-name="Deep Heat" data-price="62" /><span><strong>Deep Heat</strong><em>3 hours / $62</em></span></label><label class="ritual-option"><input type="radio" name="ritual" value="twilight-soak" data-name="Twilight Soak" data-price="54" /><span><strong>Twilight Soak</strong><em>2 hours / $54</em></span></label></div>
+      </fieldset>
+      <div class="planner-two">
+        <div class="planner-block">
+          <label class="planner-label" for="plan-date"><span>02</span> Date</label>
+          <div class="select-wrap"><select id="plan-date" name="date"><option value="Sat 19 Dec">Sat 19 Dec</option><option value="Sun 20 Dec">Sun 20 Dec</option><option value="Wed 23 Dec">Wed 23 Dec</option><option value="Sat 26 Dec">Sat 26 Dec</option><option value="Sun 27 Dec">Sun 27 Dec</option><option value="Wed 30 Dec">Wed 30 Dec</option></select></div>
+        </div>
+        <fieldset class="planner-block">
+          <legend><span>03</span> Arrival time</legend>
+          <div class="slot-options"><label class="slot-option"><input type="radio" name="slot" value="10:00" checked /><span>10:00</span></label><label class="slot-option"><input type="radio" name="slot" value="13:00" /><span>13:00</span></label><label class="slot-option"><input type="radio" name="slot" value="16:00" /><span>16:00</span></label><label class="slot-option"><input type="radio" name="slot" value="19:00" /><span>19:00</span></label></div>
+        </fieldset>
+      </div>
+      <div class="planner-block planner-guests">
+        <span class="planner-label" id="guests-label"><span>04</span> Guests</span>
+        <div class="stepper" role="group" aria-labelledby="guests-label"><button type="button" class="step-btn" data-guest-dec aria-label="Fewer guests">-</button><output id="guest-count" aria-live="polite">1</output><button type="button" class="step-btn" data-guest-inc aria-label="More guests">+</button></div>
+      </div>
+      <fieldset class="planner-block">
+        <legend><span>05</span> Add to your visit</legend>
+        <div class="extra-options"><label class="extra-option"><input type="checkbox" data-extra data-price="6" value="Towel and robe set" /><span><strong>Towel and robe set</strong><em>+$6 per person</em></span></label><label class="extra-option"><input type="checkbox" data-extra data-price="9" value="Tea service" /><span><strong>Tea service</strong><em>+$9 per person</em></span></label><label class="extra-option"><input type="checkbox" data-extra data-price="16" value="Eucalyptus salt scrub" /><span><strong>Eucalyptus salt scrub</strong><em>+$16 per person</em></span></label></div>
+      </fieldset>
+      <fieldset class="planner-block">
+        <legend><span>06</span> Who is coming?</legend>
+        <div class="form-row"><div class="form-field"><label for="plan-name">Full name</label><input id="plan-name" name="name" type="text" autocomplete="name" required /></div><div class="form-field"><label for="plan-email">Email</label><input id="plan-email" name="email" type="email" autocomplete="email" required /></div></div>
+      </fieldset>
+    </form>
+    <aside class="planner-summary" aria-label="Session summary">
+      <p class="eyebrow eyebrow--copper">Your session</p>
+      <h2 id="summary-ritual">Stillwater Circuit</h2>
+      <dl class="summary-list">
+        <div><dt>When</dt><dd id="summary-when">Sat 19 Dec / 10:00</dd></div>
+        <div><dt>Guests</dt><dd id="summary-guests">1 guest</dd></div>
+        <div><dt>Extras</dt><dd id="summary-extras">None</dd></div>
+        <div class="summary-total"><dt>Total</dt><dd id="summary-total">$48</dd></div>
+      </dl>
+      <button type="submit" form="planner-form" class="btn btn--copper btn--full">Hold my places</button>
+      <p class="form-status" id="plan-status" role="status" aria-live="polite">No payment today. We hold places for 24 hours.</p>
+    </aside>
+  </section>
+  <section class="plan-result" id="plan-result" hidden aria-labelledby="result-title"></section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Stillwater</p>
+      <p class="footer-note">A small bathhouse on the canal: cedar sauna, eucalyptus steam room, cold plunge, and a quiet room to land.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/rituals.html">Rituals</a><a href="pages/book.html">Book</a><a href="pages/visit.html">Visit</a><a href="pages/journal.html">Journal</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Stillwater Bathhouse</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
