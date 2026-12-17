@@ -31,16 +31,16 @@
     "title": "Stillwater Bathhouse complete site from PRD",
     "summary": "Design stock bathhouse site with three heat rituals, a session planner with live totals, a first-visit guide with FAQ accordion, and a journal.",
     "status": "verified",
-    "revision": 2,
+    "revision": 3,
     "created_at": "2026-12-17T07:41:13.386269Z",
-    "sealed_at": "2026-12-17T11:41:59.308695Z"
+    "sealed_at": "2026-12-17T12:09:44.316215Z"
   },
   "project": {
     "name": "Stillwater Bathhouse",
     "path": "w0035-stillwater-bathhouse",
     "branch": "devv",
-    "commit": "8eb0f2f67b779192fb26a45197960359c07a0b47",
-    "task_file": "tasks/003-professional-design-audit.md"
+    "commit": "c1301e04fe3bfbb1cc7a60a512ac2170579309cc",
+    "task_file": "tasks/004-align-content-margins.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -80,7 +80,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -94,13 +94,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e19f1989e2ece4223ccf6edfa2f8b0246ede5bb349d30736afe9aaac2983bf77",
-      "bytes": 351945
+      "sha256": "f77657c2093227122739c0af433986942e75d73e28ae31d228685896fa433f9d",
+      "bytes": 353746
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -114,13 +114,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7273b2b0f03d21d1d7d01c17f00b6bb7caec380821a24474a09a7e45c158b229",
-      "bytes": 272801
+      "sha256": "7bd8f180763339c853548def6e45baa9eb5485d0779a5f2f4aba83acaa7d4bd5",
+      "bytes": 273208
     },
     {
       "id": "rituals-desktop",
       "file": "03-rituals-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-rituals-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-rituals-desktop.jpg",
       "state": "desktop",
       "page": "/pages/rituals.html",
       "feature": "rituals",
@@ -134,13 +134,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "1db620e713c1c3a11555d4594a0974b2dbe1cb4328350eb558ce81862583ecd1",
-      "bytes": 327403
+      "sha256": "1c19c9c058e84e17c5725a5911df70273c34c6868f767c9aa6c89b1efe56cf42",
+      "bytes": 306705
     },
     {
       "id": "book-desktop",
       "file": "04-book-desktop.jpg",
-      "relativePath": "screenshots/run-002/04-book-desktop.jpg",
+      "relativePath": "screenshots/run-003/04-book-desktop.jpg",
       "state": "desktop",
       "page": "/pages/book.html",
       "feature": "session planner",
@@ -154,13 +154,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7133fade8df1b26c77935ed19754d8f0122d1355d8725c35bfa210ebccb70d3f",
-      "bytes": 106880
+      "sha256": "3427e521db04db11907f9d668d945ef49df70af14f66e5d384755fdd0260982b",
+      "bytes": 107208
     },
     {
       "id": "book-configured",
       "file": "05-book-configured.jpg",
-      "relativePath": "screenshots/run-002/05-book-configured.jpg",
+      "relativePath": "screenshots/run-003/05-book-configured.jpg",
       "state": "planner configured",
       "page": "/pages/book.html",
       "feature": "planner totals",
@@ -174,13 +174,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "eb4e78eac0314e740bbc88215beda8636ceae87eda8be00f79a5299dc0366059",
-      "bytes": 106848
+      "sha256": "432168607b4cea9f79e42aa69b83eafed702146212220d4143c931628fe55b13",
+      "bytes": 106947
     },
     {
       "id": "book-confirmed",
       "file": "06-book-confirmed.jpg",
-      "relativePath": "screenshots/run-002/06-book-confirmed.jpg",
+      "relativePath": "screenshots/run-003/06-book-confirmed.jpg",
       "state": "places held",
       "page": "/pages/book.html",
       "feature": "booking confirmation",
@@ -194,13 +194,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0231b0a3a5fa77e9ad9c9d17bd0bdb637eb6b415d6bb78596e4b74993792395b",
-      "bytes": 132039
+      "sha256": "b2327d8c229bb9dfb4d2fcff531f5e4e4b1e99c1c436a729cb3eaa07968de216",
+      "bytes": 131876
     },
     {
       "id": "visit-desktop",
       "file": "07-visit-desktop.jpg",
-      "relativePath": "screenshots/run-002/07-visit-desktop.jpg",
+      "relativePath": "screenshots/run-003/07-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit guide",
@@ -214,13 +214,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c189a557fd06f37df27286ab2b34aca221af48977cff4018cac512bb269e7a5f",
-      "bytes": 180533
+      "sha256": "67f67125bbac98d30c6b27db5d649ae0ae88f2518cdbc508546d160a41e490c1",
+      "bytes": 180982
     },
     {
       "id": "visit-faq-open",
       "file": "08-visit-faq-open.jpg",
-      "relativePath": "screenshots/run-002/08-visit-faq-open.jpg",
+      "relativePath": "screenshots/run-003/08-visit-faq-open.jpg",
       "state": "faq open",
       "page": "/pages/visit.html",
       "feature": "faq accordion",
@@ -234,13 +234,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "397b70b4c83e28e787f694c7c31902d2289e854522afbd658654a930abb4e5d5",
-      "bytes": 199467
+      "sha256": "873adb8382d6554470bbed6e6b9f8ce43da6acd8d94ceca0f2cebae54a08a43f",
+      "bytes": 199970
     },
     {
       "id": "journal-desktop",
       "file": "09-journal-desktop.jpg",
-      "relativePath": "screenshots/run-002/09-journal-desktop.jpg",
+      "relativePath": "screenshots/run-003/09-journal-desktop.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -254,13 +254,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "6a8fa330e2ec56b18bfae731d0079a31b3896cdbab3dfb575fa9ba8f310bfc9b",
-      "bytes": 131791
+      "sha256": "4a12838fcb8dbf275edde0559528b6d03bca2b7b190dcd4ac50b8c2e99e62f6b",
+      "bytes": 131930
     },
     {
       "id": "article-desktop",
       "file": "10-article-desktop.jpg",
-      "relativePath": "screenshots/run-002/10-article-desktop.jpg",
+      "relativePath": "screenshots/run-003/10-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/journal/why-we-plunge-between-rounds.html",
       "feature": "journal article",
@@ -274,13 +274,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d6faf774afab007b796a78ba424276dffa5192e0b964c6bda773c62cdc929070",
-      "bytes": 130808
+      "sha256": "d4f90885263e7c8836975ab793fca89a52b81eafa26723d13aa0a71e7a0e33ad",
+      "bytes": 134962
     },
     {
       "id": "book-mobile",
       "file": "11-book-mobile.jpg",
-      "relativePath": "screenshots/run-002/11-book-mobile.jpg",
+      "relativePath": "screenshots/run-003/11-book-mobile.jpg",
       "state": "mobile",
       "page": "/pages/book.html",
       "feature": "planner mobile",
@@ -294,20 +294,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "638dc3cccbe3a530207547d0ad9f821309bc99c8a3895643a83dc3c0430d5333",
-      "bytes": 87122
+      "sha256": "92f8094439d298a3bd5f7fdcec61ee9d25b9cc2834a2241642d97076d83e28d3",
+      "bytes": 87484
     }
   ],
   "latest": {
-    "runId": "run-002",
-    "revision": 2,
+    "runId": "run-003",
+    "revision": 3,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-17T11:41:59.308695Z",
-    "markdownSha256": "3e4cb2a9f6858fece23d0873823dbf6bd702d0ce4f46c62afe7bce6b79c67462",
-    "pdfSha256": "cfe31c16e6a8b0895a06f97483aac9a29d7ebeec3cdfef48a0871dcd845eafbb",
-    "seal": "7ca877f353b0cb4984f8ee7c4b44e5dca20312983d5903b85eba2f4595a86d98"
+    "runAt": "2026-12-17T12:09:44.316215Z",
+    "markdownSha256": "c33c00237311c4af9061628bccb26b25abc74af80e1287e3c8d5887cb8e698ee",
+    "pdfSha256": "b7a6b3ddc4e10ca84fc9e3e8c21061162e4ac11c3d541c6fb9bb7d9c8b954455",
+    "seal": "e6392f5863b64358c910cfb1d779619eaa09e6f782cef0c357679218a945abb0"
   },
   "summary": {
     "total": 11,
@@ -334,11 +334,19 @@
       "runId": "run-002",
       "date": "2026-12-17T11:41:59.308695Z",
       "summary": "Revision 2 replaces cartoon-like motifs with a professional, photography-ready visual system and recaptures 11 reviewed screenshots."
+    },
+    {
+      "revision": 3,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-003",
+      "date": "2026-12-17T12:09:44.316215Z",
+      "summary": "Revision 3 aligns the header, footer, bands, and section content to one shared horizontal grid and recaptures 11 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "7ca877f353b0cb4984f8ee7c4b44e5dca20312983d5903b85eba2f4595a86d98",
+    "digest": "e6392f5863b64358c910cfb1d779619eaa09e6f782cef0c357679218a945abb0",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Stillwater Bathhouse",
-  "updated_at": "2026-12-17T11:42:00.958407Z",
+  "updated_at": "2026-12-17T12:09:45.841698Z",
   "packages": [
     {
       "id": "task-002-stillwater-bathhouse",
       "path": "tasks/task-002-stillwater-bathhouse",
       "status": "verified",
-      "revision": 2,
+      "revision": 3,
       "score": 100,
-      "seal": "7ca877f353b0cb4984f8ee7c4b44e5dca20312983d5903b85eba2f4595a86d98"
+      "seal": "e6392f5863b64358c910cfb1d779619eaa09e6f782cef0c357679218a945abb0"
     }
   ]
 }

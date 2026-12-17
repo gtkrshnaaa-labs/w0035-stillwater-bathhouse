@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-17T11:42:00.958407Z",
+  "updated_at": "2026-12-17T12:09:45.841698Z",
   "project": "Stillwater Bathhouse",
   "packages": [
     {
       "id": "task-002-stillwater-bathhouse",
       "path": "tasks/task-002-stillwater-bathhouse",
-      "revision": 2,
+      "revision": 3,
       "score": 100,
       "evidence": "11/11",
-      "seal": "7ca877f353b0cb4984f8ee7c4b44e5dca20312983d5903b85eba2f4595a86d98"
+      "seal": "e6392f5863b64358c910cfb1d779619eaa09e6f782cef0c357679218a945abb0"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 10,
     "accessibility_violations": 0
   },
-  "seal": "07836e1242fedb78e8dc11dfc8ece51db8268e987a5038bd52cab148f17222ec"
+  "seal": "c931071612119dbfda29442fb55c8dc527ea894741fe0c4eb4b5ef08631f5428"
 }

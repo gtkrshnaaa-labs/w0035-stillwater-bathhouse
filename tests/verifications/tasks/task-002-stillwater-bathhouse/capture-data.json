@@ -1,7 +1,7 @@
 {
   "repo": "w0035-stillwater-bathhouse",
-  "runId": "run-002",
-  "capturedAt": "2026-12-17T11:41:59.286Z",
+  "runId": "run-003",
+  "capturedAt": "2026-12-17T12:09:44.293Z",
   "routes": [
     "/",
     "/pages/rituals.html",
@@ -14,7 +14,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -32,7 +32,7 @@
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -50,7 +50,7 @@
     {
       "id": "rituals-desktop",
       "file": "03-rituals-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-rituals-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-rituals-desktop.jpg",
       "state": "desktop",
       "page": "/pages/rituals.html",
       "feature": "rituals",
@@ -68,7 +68,7 @@
     {
       "id": "book-desktop",
       "file": "04-book-desktop.jpg",
-      "relativePath": "screenshots/run-002/04-book-desktop.jpg",
+      "relativePath": "screenshots/run-003/04-book-desktop.jpg",
       "state": "desktop",
       "page": "/pages/book.html",
       "feature": "session planner",
@@ -86,7 +86,7 @@
     {
       "id": "book-configured",
       "file": "05-book-configured.jpg",
-      "relativePath": "screenshots/run-002/05-book-configured.jpg",
+      "relativePath": "screenshots/run-003/05-book-configured.jpg",
       "state": "planner configured",
       "page": "/pages/book.html",
       "feature": "planner totals",
@@ -104,7 +104,7 @@
     {
       "id": "book-confirmed",
       "file": "06-book-confirmed.jpg",
-      "relativePath": "screenshots/run-002/06-book-confirmed.jpg",
+      "relativePath": "screenshots/run-003/06-book-confirmed.jpg",
       "state": "places held",
       "page": "/pages/book.html",
       "feature": "booking confirmation",
@@ -122,7 +122,7 @@
     {
       "id": "visit-desktop",
       "file": "07-visit-desktop.jpg",
-      "relativePath": "screenshots/run-002/07-visit-desktop.jpg",
+      "relativePath": "screenshots/run-003/07-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit guide",
@@ -140,7 +140,7 @@
     {
       "id": "visit-faq-open",
       "file": "08-visit-faq-open.jpg",
-      "relativePath": "screenshots/run-002/08-visit-faq-open.jpg",
+      "relativePath": "screenshots/run-003/08-visit-faq-open.jpg",
       "state": "faq open",
       "page": "/pages/visit.html",
       "feature": "faq accordion",
@@ -158,7 +158,7 @@
     {
       "id": "journal-desktop",
       "file": "09-journal-desktop.jpg",
-      "relativePath": "screenshots/run-002/09-journal-desktop.jpg",
+      "relativePath": "screenshots/run-003/09-journal-desktop.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -176,7 +176,7 @@
     {
       "id": "article-desktop",
       "file": "10-article-desktop.jpg",
-      "relativePath": "screenshots/run-002/10-article-desktop.jpg",
+      "relativePath": "screenshots/run-003/10-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/journal/why-we-plunge-between-rounds.html",
       "feature": "journal article",
@@ -194,7 +194,7 @@
     {
       "id": "book-mobile",
       "file": "11-book-mobile.jpg",
-      "relativePath": "screenshots/run-002/11-book-mobile.jpg",
+      "relativePath": "screenshots/run-003/11-book-mobile.jpg",
       "state": "mobile",
       "page": "/pages/book.html",
       "feature": "planner mobile",
