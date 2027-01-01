@@ -1,26 +1,36 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-17T12:09:45.841698Z",
-  "project": "Stillwater Bathhouse",
-  "packages": [
+  "project": "w0035-stillwater-bathhouse",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T11:34:21.324Z",
+  "screenshots": [
     {
-      "id": "task-002-stillwater-bathhouse",
-      "path": "tasks/task-002-stillwater-bathhouse",
-      "revision": 3,
-      "score": 100,
-      "evidence": "11/11",
-      "seal": "e6392f5863b64358c910cfb1d779619eaa09e6f782cef0c357679218a945abb0"
+      "id": "01",
+      "file": "screenshots/w0035-stillwater-bathhouse/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 91406,
+      "sha256": "d5876f6115492f84bc33a6a374bbbbe61afab1bebb295d6a347fc7354787621e"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0035-stillwater-bathhouse/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 462727,
+      "sha256": "d96c05f1a60be3c0315dcc6ddfcdcff05d8e26e1696adce3baace62f2ea8f44c"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0035-stillwater-bathhouse/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 48553,
+      "sha256": "33d352a4e68d703447cdbbda921b736bb353ae1f7be8aafadda58518334a400e"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0035-stillwater-bathhouse/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 357935,
+      "sha256": "757a939a9075030f1cb7e934c88f0dfefc6252ab99688edc83ce896f1719ff35"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 11,
-    "tests_passed": 10,
-    "tests_total": 10,
-    "accessibility_violations": 0
-  },
-  "seal": "c931071612119dbfda29442fb55c8dc527ea894741fe0c4eb4b5ef08631f5428"
+  "browserErrors": []
 }

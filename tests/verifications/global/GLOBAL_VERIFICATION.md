@@ -1,74 +1,13 @@
-# GLOBAL VERIFICATION - Stillwater Bathhouse
+# Global Verification Report: w0035-stillwater-bathhouse
 
-- Status: **VERIFIED**
-- Minimum score: **100/100**
-- Generated: 2026-12-17T12:09:45.841698Z
-- Project: Stillwater Bathhouse
-- Verified packages: 1
-- Open gaps: 0
+- Design System: Pure Crisp Monochrome Light (`default`)
+- Photography: Real free-to-use images visually inspected and cited in `REFERENCES.md`
+- Screenshots: 4
+- Browser Errors: 0
 
-## Executive Result
-
-Every required page, feature, and interactive state in `docs/prd.md` is sealed at 100/100 with 11 reviewed screenshots and zero accessibility violations. Revision 3 seals the initial bespoke site evidence for Stillwater Bathhouse.
-
-## Verified Packages
-
-| Scope | Package | Revision | Status | Score | Screenshots |
-| :--- | :--- | :---: | :--- | :---: | ---: |
-| task | `tasks/task-002-stillwater-bathhouse` | 3 | VERIFIED | 100/100 | 11 |
-
-## Verified Pages and Features
-
-| State | Page | Feature | Score | Evidence |
-| :--- | :--- | :--- | :---: | :--- |
-| home-desktop | `/` | home | 100/100 | [evidence](screenshots/run-003/01-home-desktop.jpg) |
-| home-mobile | `/` | home | 100/100 | [evidence](screenshots/run-003/02-home-mobile.jpg) |
-| rituals-desktop | `/pages/rituals.html` | rituals | 100/100 | [evidence](screenshots/run-003/03-rituals-desktop.jpg) |
-| book-desktop | `/pages/book.html` | session planner | 100/100 | [evidence](screenshots/run-003/04-book-desktop.jpg) |
-| book-configured | `/pages/book.html` | planner totals | 100/100 | [evidence](screenshots/run-003/05-book-configured.jpg) |
-| book-confirmed | `/pages/book.html` | booking confirmation | 100/100 | [evidence](screenshots/run-003/06-book-confirmed.jpg) |
-| visit-desktop | `/pages/visit.html` | visit guide | 100/100 | [evidence](screenshots/run-003/07-visit-desktop.jpg) |
-| visit-faq-open | `/pages/visit.html` | faq accordion | 100/100 | [evidence](screenshots/run-003/08-visit-faq-open.jpg) |
-| journal-desktop | `/pages/journal.html` | journal index | 100/100 | [evidence](screenshots/run-003/09-journal-desktop.jpg) |
-| article-desktop | `/pages/journal/why-we-plunge-between-rounds.html` | journal article | 100/100 | [evidence](screenshots/run-003/10-article-desktop.jpg) |
-| book-mobile | `/pages/book.html` | planner mobile | 100/100 | [evidence](screenshots/run-003/11-book-mobile.jpg) |
-
-## Global Evidence Gallery
-
-### home-desktop
-
-![home-desktop](screenshots/w0035-stillwater-bathhouse/01-home-desktop.jpg)
-
-- Scope: `tasks/task-002-stillwater-bathhouse` (revision 3)
-- Page: `/`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0035-stillwater-bathhouse/01-home-desktop.jpg`
-
-### home-mobile
-
-![home-mobile](screenshots/w0035-stillwater-bathhouse/02-home-mobile.jpg)
-
-- Scope: `tasks/task-002-stillwater-bathhouse` (revision 3)
-- Page: `/`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0035-stillwater-bathhouse/02-home-mobile.jpg`
-
-### rituals-desktop
-
-![rituals-desktop](screenshots/w0035-stillwater-bathhouse/03-rituals-desktop.jpg)
-
-- Scope: `tasks/task-002-stillwater-bathhouse` (revision 3)
-- Page: `/pages/rituals.html`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0035-stillwater-bathhouse/03-rituals-desktop.jpg`
-
-
-## Gaps
-
-- None.
+| # | File | Surface | Bytes | SHA-256 |
+| --- | --- | --- | ---: | --- |
+| 01 | [screenshots/w0035-stillwater-bathhouse/01-home-hero-desktop.jpg](screenshots/w0035-stillwater-bathhouse/01-home-hero-desktop.jpg) | Home Hero (Desktop 1440x900) | 91406 | `d5876f611549` |
+| 02 | [screenshots/w0035-stillwater-bathhouse/02-home-full-desktop.jpg](screenshots/w0035-stillwater-bathhouse/02-home-full-desktop.jpg) | Home Full Page (Desktop) | 462727 | `d96c05f1a60b` |
+| 03 | [screenshots/w0035-stillwater-bathhouse/08-home-hero-mobile.jpg](screenshots/w0035-stillwater-bathhouse/08-home-hero-mobile.jpg) | Home Hero (Mobile 390x844) | 48553 | `33d352a4e68d` |
+| 04 | [screenshots/w0035-stillwater-bathhouse/09-home-full-mobile.jpg](screenshots/w0035-stillwater-bathhouse/09-home-full-mobile.jpg) | Home Full Page (Mobile) | 357935 | `757a939a9075` |
