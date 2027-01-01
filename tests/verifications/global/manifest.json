@@ -1,7 +1,7 @@
 {
   "project": "w0035-stillwater-bathhouse",
   "designSystem": "default-monochrome-light",
-  "generatedAt": "2027-01-01T11:34:21.324Z",
+  "generatedAt": "2027-01-01T12:30:21.633Z",
   "screenshots": [
     {
       "id": "01",
@@ -14,8 +14,8 @@
       "id": "02",
       "file": "screenshots/w0035-stillwater-bathhouse/02-home-full-desktop.jpg",
       "label": "Home Full Page (Desktop)",
-      "bytes": 462727,
-      "sha256": "d96c05f1a60be3c0315dcc6ddfcdcff05d8e26e1696adce3baace62f2ea8f44c"
+      "bytes": 461733,
+      "sha256": "75d14b6d172bf93e8845309ff327dcf37de3fb6ebdbc7dc1d241a207f25e7608"
     },
     {
       "id": "03",
@@ -28,8 +28,8 @@
       "id": "04",
       "file": "screenshots/w0035-stillwater-bathhouse/09-home-full-mobile.jpg",
       "label": "Home Full Page (Mobile)",
-      "bytes": 357935,
-      "sha256": "757a939a9075030f1cb7e934c88f0dfefc6252ab99688edc83ce896f1719ff35"
+      "bytes": 357096,
+      "sha256": "32f9f6abe10ed77f86b81aa8eb708d87b3504013eed792c6d190bdd08b6c7d8e"
     }
   ],
   "browserErrors": []
